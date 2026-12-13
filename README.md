@@ -1,4 +1,4 @@
-# Reloads My Funeral Like a Rough Draft
+# funeral-rough-draft-20261213
 
 A one-line Yelp-style review by a game character rating the player who
 controls them, entered in
